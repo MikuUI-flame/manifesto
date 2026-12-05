@@ -66,6 +66,7 @@
   <remove-project name="platform/packages/providers/DownloadProvider" />
 
   <!-- System -->
+  <remove-project name="platform/system/chre" />
   <remove-project name="platform/system/bpf" />
   <remove-project name="platform/system/core" />
   <remove-project name="platform/system/extras" />

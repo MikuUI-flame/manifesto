@@ -22,6 +22,8 @@
 
   <project path="hardware/qcom/wlan" name="android_hardware_qcom_wlan" remote="lineage" revision="lineage-24.0" />
 
+  <project path="system/chre" name="android_system_chre" remote="lineage" revision="lineage-24.0" />
+
   <!-- Telephony -->
   <project path="vendor/codeaurora/telephony" name="android_vendor_codeaurora_telephony" remote="lineage" />
 
