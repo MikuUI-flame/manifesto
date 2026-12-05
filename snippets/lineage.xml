@@ -11,6 +11,7 @@
 
   <!-- HALs -->
   <project path="hardware/lineage/interfaces" name="android_hardware_lineage_interfaces" remote="lineage" revision="lineage-24.0" />
+  <project path="hardware/google/camera" name="android_hardware_google_camera" groups="pdk" remote="lineage" revision="lineage-24.0" />
   <project path="hardware/google/pixel" name="android_hardware_google_pixel" remote="lineage" revision="lineage-24.0" />
   <project path="hardware/google/pixel-sepolicy" name="android_hardware_google_pixel-sepolicy" remote="lineage" revision="lineage-24.0" />
   <project path="hardware/knowles/athletico/sound_trigger_hal" name="android_hardware_knowles_athletico_sound_trigger_hal" remote="lineage" revision="lineage-24.0" />
